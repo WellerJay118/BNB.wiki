@@ -18,7 +18,7 @@
 
 # Bookings
 1. Logged in and Demo Users can:
-* Book a `Spot` from StartDate to EndDate
+* Book a `Spot` from `StartDate` to `EndDate`
 
 
 ## Bonus MVPs
