@@ -1,0 +1,1 @@
+![Database Schema](https://aajw-bnb-clone.s3.us-east-2.amazonaws.com/schema.png)
